@@ -1,2 +1,14 @@
-# SQL-Projects
-Developed and implemented SQL stored procedures and functions for data processing, including prime number generation, employee salary management, and order analytics using MySQL.
+# SQL Stored Procedures & Functions
+
+This project demonstrates SQL programming using MySQL.
+
+Includes:
+- Prime number generator
+- Employee salary update system
+- Order status analytics
+- Mathematical functions
+
+Technologies:
+- MySQL
+- Stored Procedures
+- Functions
